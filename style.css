@@ -1,0 +1,462 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --bg-color:#f1f1f1;
+    --bg-secondary:#fbfbfb;
+    --dark-gray:#333;
+    --light-brown:#c7a17a;
+    --black:#1f2226;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body{
+    font-family: "Roboto", sans-serif;
+    background-color: var(--bg-color);
+}
+
+h1,h2,h3{
+    font-family: "Gravitas One", serif;
+    color: var(--dark-gray);
+}
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+/*======= Utility classes ==========*/
+.container{
+    max-width: 1550px;
+    margin: auto;
+}
+
+
+.text-primary{
+    color: var(--light-brown);
+}
+
+.heading{
+    text-align: center;
+    font-weight: 600;
+}
+
+
+.heading span{
+    font-size: 22px;
+}
+
+.heading h2{
+    font-size: 40px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* ======= header style start =======*/ 
+
+#head{
+    position: fixed;
+    background-color: #fff;
+    width: 100%;
+    border-bottom: 1px solid #ccc;
+}
+
+#head .navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1550px;
+    margin: auto;
+    height: 90px;
+}
+
+#head .navbar .logo{
+    width: 300px;
+}
+
+#head .navbar ul{
+    display: flex;
+}
+
+#head .navbar ul li a{
+    color: var(--dark-gray);
+    font-size: 24px;
+    margin: 0 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+
+#head .navbar ul li a:hover{
+    color: var(--light-brown);
+}
+/* ======= header style end =======*/
+
+
+
+/* ======= home style start =======*/
+#home{
+    background: url("./images/home-bg.png") center no-repeat;
+    background-size: 100%;
+    background-color: var(--bg-color);
+}
+#home .home-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    min-height: 100vh;
+    gap: 3rem;
+    align-items: center;
+}
+
+
+#home .home-container .text h3{
+    font-size: 40px;
+    font-weight: 400;
+}
+
+
+#home .home-container .text h1{
+    font-size: 80px;
+    text-transform: uppercase;
+    line-height: 1.3;
+}
+
+#home .home-container .text p{
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+
+#home .home-container .text .btn{
+    display: inline-block;
+    margin-top: 2rem;
+    background-color: var(--light-brown);
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+
+#home .home-container .text .btn:hover{
+    background-color: var(--dark-gray);
+}
+
+
+#home .home-container .text .btn i{
+    margin-left: 5px;
+}
+
+
+#home .home-container img{
+    display: block;
+    width: 100%;
+}
+
+
+
+/* ======= home style end =======*/
+
+
+/* ======= about style start =======*/
+
+.about{
+    padding: 6rem;
+    background-color: var(--bg-secondary);
+}
+
+.about .row{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    align-items: center;
+}
+
+
+.about .row .about-content h2{
+    font-size: 28px;
+}
+
+.about .row .item{
+    margin: 2rem 0;
+}
+
+
+.about .row .item h3{
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+
+
+/* ======= about style end =======*/
+
+
+
+
+/* ======= Menu style start =======*/
+
+#menu{
+    background-color: var(--bg-color);
+    padding: 6rem 0;
+}
+
+
+#menu .row{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 2rem;
+    gap: 5rem;
+    align-items: center;
+}
+
+#menu .row .col .item{
+    display: flex;
+    align-items: center;
+    margin: 30px 0;
+    border: 1px solid #ddd;
+    padding: 25px 20px;
+}
+
+#menu .row .col .item img{
+    width: 80px;
+    margin-left: -50px;
+}
+
+
+#menu .row .col .item .details{
+    margin-left: 20px;
+}
+
+
+#menu .row .col .item .details h3{
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+
+#menu .row .col .item .details p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#menu .row .col .item .price{
+    border-left: 1px solid #eee;
+    padding: 20px;
+    margin: auto;
+}
+
+
+#menu .row .col .item .price p{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+
+/* ======= Menu style end =======*/
+
+
+
+/* ======= testimonials style start =======*/
+
+
+#testimonials{
+    padding: 6rem 0;
+    background-color: var(--bg-secondary);
+}
+
+
+#testimonials .row{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-top: 6rem;
+    gap: 2.5rem;
+}
+
+
+#testimonials .row .item{
+    background-color: var(--bg-color);
+    text-align: center;
+    padding: 25px 25px 35px;
+}
+
+
+#testimonials .row .item img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    margin-top: -50%;
+    box-shadow: 2px 2px 5px rgb(0, 0, 0, 0.5);
+}
+
+
+
+#testimonials .row .item h3{
+    margin: 20px 0 10px;
+}
+
+
+
+#testimonials .row .item p{
+    line-height: 1.6;
+}
+
+
+/* ======= testimonials style end =======*/
+
+
+/* ======= contact style start =======*/
+
+#contact{
+    padding: 6rem 0;
+}
+
+
+#contact .row{
+    display: grid;
+    grid-template-columns: 2fr 1.4fr;
+    margin-top: 2rem;
+}
+
+
+#contact .row .contact-content{
+    background-color: #fff;
+    padding: 2.5rem;
+}
+
+
+
+
+#contact .row .contact-content h3{
+    font-size: 26px;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+
+
+#contact .row .contact-content form input ,
+#contact .row .contact-content form textarea {
+    display: block;
+    width: 100%;
+    margin: 15px 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+
+#contact .row .contact-content form .btn-submit{
+    background-color: var(--black);
+    width: 100%;
+    color: #fff;
+    padding: 20px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+
+
+#contact .row .contact-content form .btn-submit:hover{
+    background-color: var(--light-brown);
+}
+
+
+
+#contact .map iframe{
+    width: 100%;
+    height: 100%;
+}
+
+
+
+/* ======= contact style end =======*/
+
+
+
+/* ======= footer-top style start =======*/
+
+#footer .footer-top{
+    padding: 6rem 0;
+    background: url(images/footer-bg.png);
+    color: #fff;
+}
+
+#footer .footer-top .row{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem;
+}
+
+
+#footer .footer-top .row .col h3{
+    color: #fff;
+    margin: 15px;
+}
+
+
+#footer .footer-top .row .col p{
+    width: 400px;
+    line-height: 1.6;
+}
+
+
+#footer .footer-top .row .col ul li{
+    margin: 10px 0;
+}
+
+#footer .footer-top .row .col ul li i{
+    margin-right: 5px;
+}
+
+
+#footer .footer-top .row .col ul li a{
+    color: #fff;
+}
+
+/* ======= footer-top style end =======*/
+
+
+/* ======= copy-right style start =======*/
+
+#footer .copy-right{
+    background-color: var(--dark-gray);
+    padding: 30px 0;
+    text-align: center;
+    color: #fff;
+}
+
+
+#footer .copy-right p{
+    font-weight: 500;
+}
+
+
+#footer .copy-right p a{
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+
+#footer .copy-right p a:hover{
+    color: var(--light-brown);
+}
+
+/* ======= copy-right style end =======*/
+
